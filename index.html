@@ -3,28 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amazon Ads History Exporter — Export Change History to CSV</title>
-  <meta name="description" content="Export Amazon Ads Change History to CSV. Free unlimited History exports; Pro adds Batch Export, account-level History, date presets and Enriched CSV.">
+  <title>Amazon Ads History Exporter: status after Amazon's History redesign</title>
+  <meta name="description" content="Amazon redesigned its Ads History page on Dec 14, 2026, and this extension can no longer read it. Its scope and future are under review.">
   <link rel="canonical" href="https://miltonstylesllc.github.io/ads-history-exporter/">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Amazon Ads History Exporter",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Chrome, Microsoft Edge",
-    "description": "Browser extension for Chrome and Microsoft Edge that exports the Amazon Ads Change History tab to CSV. Free unlimited History exports; Pro adds Batch Export, Account-Level History, date presets, and Enriched CSV.",
-    "url": "https://miltonstylesllc.github.io/ads-history-exporter/",
-    "downloadUrl": ["https://chromewebstore.google.com/detail/hoamefolmpkjfoobcbkpjhmabecgncgk", "https://microsoftedge.microsoft.com/addons/detail/cphppnbbfdgjgkhokghgcigbgkhanccd"],
-    "dateModified": "2026-11-03",
-    "offers": [
-      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "Pro monthly", "price": "9.99", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "Pro yearly", "price": "79", "priceCurrency": "USD" }
-    ],
-    "publisher": { "@type": "Organization", "name": "Milton Styles LLC" }
-  }
-  </script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -444,6 +425,39 @@
       margin-top: 8px;
     }
 
+    /* Status notice (2026-12-15): the page is in a transitional state after Amazon's History redesign */
+    .status-notice {
+      text-align: left;
+      background: #1a2535;
+      border: 1px solid #ff9900;
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 28px;
+    }
+    .status-notice p {
+      font-size: 15px;
+      color: #c8d3dc;
+      line-height: 1.65;
+    }
+    .status-notice p + p { margin-top: 10px; }
+    .status-notice a { color: #ff9900; }
+    .archived-label {
+      font-size: 13px;
+      color: #aab4be;
+      line-height: 1.6;
+      border-top: 1px solid #3d4f63;
+      border-bottom: 1px solid #3d4f63;
+      padding: 12px 0;
+      margin-bottom: 24px;
+    }
+    .archived-label strong {
+      color: #ffffff;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+    .archived { opacity: 0.55; }
+
     footer {
       margin-top: 32px;
       font-size: 12px;
@@ -475,12 +489,19 @@
       </svg>
     </div>
 
-    <p class="eyebrow">Amazon Ads History Exporter</p>
-    <h1>Export Amazon Ads Change History to CSV.</h1>
-    <p class="subhead">
-      Amazon's Change History tab has no export button.
-    </p>
+    <p class="eyebrow">Amazon Ads History Exporter &middot; Status update, December 15, 2026</p>
+    <h1>Amazon redesigned its History page. This extension cannot read the new design.</h1>
 
+    <section class="status-notice" aria-label="Status update">
+      <p>Amazon Ads History Exporter was built to export the Change History tab in Amazon Ads to CSV. On December 14, 2026, Amazon replaced the History page with a new design for account-level History and for many campaigns. The extension cannot read the new page. Only older Sponsored Brands and video campaign History pages, which still use the previous design, can still be exported.</p>
+      <p>In our testing (December 14&ndash;15, 2026), the new page reached back about four months, and Amazon's own Export button saved the rows on the current page. Much of what the extension offered, including its long date ranges, no longer applies.</p>
+      <p>In light of these changes, the extension's scope and future are under review. It is no longer promoted, and the install links have been removed from this page.</p>
+      <p>Already have the extension? It still exports those older History pages. Questions about the extension or a Pro subscription, including canceling, go to <a href="mailto:support@miltonstyles.com">support@miltonstyles.com</a>.</p>
+    </section>
+
+    <p class="archived-label" id="archived-label"><strong>Archived</strong> &nbsp;The original page from November 2026, kept for reference only. It is out of date, it is not an offer to install or subscribe, and it does not promise that the extension will be updated.</p>
+
+    <div class="archived" role="region" aria-labelledby="archived-label">
     <section id="video" class="video-section" aria-labelledby="video-heading">
       <h2 id="video-heading" class="video-section__heading">Watch the walkthrough</h2>
       <p class="video-section__sub">
@@ -543,11 +564,6 @@
         <div class="tier-price">$9.99<span style="font-size:13px;font-weight:400;color:#8a9bb0">/mo</span></div>
         <div class="tier-desc">The three-step workflow above: Batch Export, Account-Level History, Enriched CSV, plus date presets and Max. $79/year. Cancel anytime from the extension.</div>
       </div>
-    </div>
-
-    <div class="links">
-      <a class="btn primary" href="https://chromewebstore.google.com/detail/hoamefolmpkjfoobcbkpjhmabecgncgk" target="_blank" rel="noopener">Get on Chrome Web Store</a>
-      <a class="btn primary" href="https://microsoftedge.microsoft.com/addons/detail/cphppnbbfdgjgkhokghgcigbgkhanccd" target="_blank" rel="noopener">Get it for Microsoft Edge</a>
     </div>
 
     <section id="faq" class="faq" aria-labelledby="faq-title">
@@ -613,6 +629,7 @@
         </div>
       </details>
     </section>
+    </div>
 
     <section class="related-tool" aria-labelledby="related-rank-title">
       <div class="related-tool__row">
